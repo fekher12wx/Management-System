@@ -1,7 +1,5 @@
-import type { NextConfig } from "next";
-
-const nextConfig: NextConfig = {
-  /* config options here */
+const config = {
+  // Next.js config options
 };
 
-export default nextConfig;
+export default config;
